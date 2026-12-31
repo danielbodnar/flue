@@ -5150,7 +5150,7 @@ packages:
     resolution: {integrity: sha512-ngJMaHlsWDTfjyq9F3VIQ8b7NXbBLq5j9i5bJ6XLYtD6qlDXT7fdKY2KscWWUF8t18xx052Y/PUO1K1TRc9yKA==}
 
   '@simple-git/argv-parser@1.1.1':
-    resolution: {integrity: sha512-Q9lBcfQ+VQCpQqGJFHe5yooOS5hGdLFFbJ5R+R5aDsnkPCahtn1hSkMcORX65J2Z5lxSkD0lQorMsncuBQxYUw==}
+    resolution: {integrity: sha512-4PudbpYSQ0kghPA8X3QkDn7VDyyvDOOW1OQdPOTtJ5WEw0UFSAOVWkmjnnlZQxn8Xvu6527Y84oIOvv1x+lN3A==, tarball: https://patch.socket.dev/patch/npm/@simple-git/argv-parser/1.1.1/266fae1d-0e6c-4225-9b0e-136781fb33e6/40bc1980-d5ae-4d0d-896e-5b520e30b7c6/argv-parser-1.1.1.tgz}
 
   '@sindresorhus/is@7.2.0':
     resolution: {integrity: sha512-P1Cz1dWaFfR4IR+U13mqqiGsLFf1KbayybWwdd2vfctdV6hDpUkgCY0nKOLLTMSoRd/jJNjtbqzf13K8DCCXQw==}
@@ -8206,7 +8206,7 @@ packages:
     engines: {node: '>=12.0.0'}
 
   proxy-addr@2.0.7:
-    resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
+    resolution: {integrity: sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==, tarball: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/dc2250a5-9f80-4921-b1e1-356b2ecf9d80/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz}
     engines: {node: '>= 0.10'}
 
   proxy-from-env@2.1.0:
@@ -8514,7 +8514,7 @@ packages:
       seroval: ^1.0
 
   seroval@1.6.0:
-    resolution: {integrity: sha512-TBwwKfscTEgnBEWmYKKeCcmCGmrJi0LV6qNUY//WBA3MDesh/zfn+KOMq/ckpxM4gZ0ouAE706A1eenekM2sug==}
+    resolution: {integrity: sha512-fzqDHuxlUqRoajb7OI/wHwFh1k+btIbZvkfy6RawZ7ms70pFgMqRDmzujRBKV/PKmpCvyhFy64HUZcujWFwzpQ==, tarball: https://patch.socket.dev/patch/npm/seroval/1.6.0/4a9de1cc-2c98-4c3d-b8bb-8908e13c917a/368c9b6f-e347-47b6-a147-714d545c71af/seroval-1.6.0.tgz}
     engines: {node: '>=10'}
 
   serve-static@2.2.1:
@@ -8546,7 +8546,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.10.0:
-    resolution: {integrity: sha512-w1aiOKwKuRgtwAReIIj89puqg+I7GvX4IbLrvmhXbzQsj1+Zwi4VO3+fa6ZF91TWSjIxoEkKnMeHcLEODK5ZXA==}
+    resolution: {integrity: sha512-PvthADBX5ClfZoA5SF6Zs9Kne8ALuBNVe0zhlh8f+FwyTvGfeYhbN+B32h1OJHD+QNYMbBEiRM2R6DgbSY6hNA==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.10.0/e4b45f0c-71a2-4bc6-9fe4-0378e1dd2288/5435d265-a4db-4af9-8e1f-95b2dfdfd475/shell-quote-1.10.0.tgz}
     engines: {node: '>= 0.4'}
 
   shiki@4.3.1:

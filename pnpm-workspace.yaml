@@ -39,3 +39,4 @@ minimumReleaseAgeExclude:
   - protobufjs
   - react
   - react-dom
+trustLockfile: true
